@@ -1,8 +1,8 @@
-Design
+
  
 Design Patterns
  
-The application utilises the Iterator design pattern and the Command design pattern. The Iterator design pattern was used to effectively iterate through the collection of all courses for a degree program to find recommendations or provide a list of previous courses. The Command design pattern was used to handle multiple requests between the client and system, such as loading the course collections and creating a student object.
+The application utilizes the Iterator design pattern and the Command design pattern. The Iterator design pattern was used to effectively iterate through the collection of all courses for a degree program to find recommendations or provide a list of previous courses. The Command design pattern was used to handle multiple requests between the client and system, such as loading the course collections and creating a student object.
  
 Conformance to SOLID
  
